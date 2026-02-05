@@ -1,0 +1,10 @@
+# Valentine Request Script
+applicant = "Tlotlo Nkome"
+budget = 0.00
+effort = 100
+feelings = "production_ready ❤️"
+
+if budget == 0:
+    print("Flowers pending, commitment confirmed ❤️")
+
+response = input("Will you be my Valentine? (yes/yes) ")
